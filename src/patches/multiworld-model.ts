@@ -2,7 +2,7 @@ import { defineVarProperty } from "../utils";
 import { saveDataPackage, loadDataPackage } from "../package-utils";
 import * as ap from "archipelago.js";
 import MwRandomizer from "../plugin";
-import { sendTrap } from "./traps";
+import { sendTrap, applyPendingTraps, clearPendingTraps } from "./traps";
 import { ItemInfo } from "../item-data.model";
 
 export function patch(plugin: MwRandomizer) {
@@ -442,10 +442,15 @@ export function patch(plugin: MwRandomizer) {
 				this.receivedItemMap = null as any;
 				this.seenChests = null as any;
 				this.trapsReceived = null as any;
+				clearPendingTraps();
 			},
 
 			onLevelLoadStart() {
 				this.setVars();
+			},
+
+			onLevelLoaded() {
+				applyPendingTraps();
 			},
 
 			onStorageSave(savefile) {
