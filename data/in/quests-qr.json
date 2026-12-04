@@ -1458,6 +1458,8 @@
 				[ "region", "open", "trail" ],
 				[ "item", "Meteor Shade" ],
 				[ "item", "Heat" ],
+				[ "item", "Cold" ],
+				[ "item", "Wave" ],
 				[ "item", "Shock" ]
 			]
 		},
