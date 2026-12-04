@@ -444,7 +444,7 @@ export function patch(plugin: MwRandomizer) {
 				this.trapsReceived = null as any;
 			},
 
-			onLevelLoadStart() {
+			onLevelLoaded() {
 				this.setVars();
 			},
 
