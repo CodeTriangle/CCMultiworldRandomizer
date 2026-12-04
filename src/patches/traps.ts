@@ -5,7 +5,31 @@ let trapenemy_settings = {};
 trapenemy_settings.type = "trap-dummy";
 let trapenemy = null
 
-export function sendTrap(item: ap.Item){
+const pendingTraps: ap.Item[] = [];
+
+function canApplyTraps(): boolean {
+  return !!ig.game.playerEntity && !ig.game.teleporting.active;
+}
+
+export function sendTrap(item: ap.Item) {
+  if (canApplyTraps()) {
+    applyTrap(item);
+  } else {
+    pendingTraps.push(item);
+  }
+}
+
+export function applyPendingTraps() {
+  while (pendingTraps.length > 0 && canApplyTraps()) {
+    applyTrap(pendingTraps.shift()!);
+  }
+}
+
+export function clearPendingTraps() {
+  pendingTraps.length = 0;
+}
+
+function applyTrap(item: ap.Item) {
   switch(item.name) {
     case "Forgetfulness Trap":
       sc.model.player.exp = 0;
