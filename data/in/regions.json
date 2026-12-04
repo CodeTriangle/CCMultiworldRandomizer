@@ -28,6 +28,7 @@
 				{
 					"from": "bergen",
 					"to": "mine.1",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Mine Pass", 1 ]
 					]
@@ -35,6 +36,7 @@
 				{
 					"from": "mine.1",
 					"to": "mine.2",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Mine Key", 1 ]
 					]
@@ -42,6 +44,7 @@
 				{
 					"from": "mine.2",
 					"to": "mine.3",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Mine Key", 2 ]
 					]
@@ -49,6 +52,7 @@
 				{
 					"from": "mine.3",
 					"to": "mine.4",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Mine Key", 3 ]
 					]
@@ -56,6 +60,7 @@
 				{
 					"from": "mine.4",
 					"to": "mine.5",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Mine Key", 5 ]
 					]
@@ -63,6 +68,7 @@
 				{
 					"from": "mine.4",
 					"to": "mine.6",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Heat", 1 ]
 					]
@@ -70,6 +76,7 @@
 				{
 					"from": "mine.6",
 					"to": "mine.7",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Mine Key", 5 ]
 					]
@@ -77,6 +84,7 @@
 				{
 					"from": "mine.1",
 					"to": "mine.8",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Mine Master Key", 1 ]
 					]
@@ -104,6 +112,7 @@
 				{
 					"from": "valley",
 					"to": "fajro.1",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Yellow Sand Shade", 1 ]
 					]
@@ -111,6 +120,7 @@
 				{
 					"from": "fajro.1",
 					"to": "fajro.2",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Faj'ro Key", 1 ],
 						[ "item", "Heat" ]
@@ -119,6 +129,7 @@
 				{
 					"from": "fajro.2",
 					"to": "fajro.3",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Faj'ro Key", 3 ]
 					]
@@ -126,6 +137,7 @@
 				{
 					"from": "fajro.1",
 					"to": "fajro.5",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Cold", 1 ]
 					]
@@ -133,6 +145,7 @@
 				{
 					"from": "fajro.5",
 					"to": "fajro.6",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "White Key", 1 ]
 					]
@@ -140,6 +153,7 @@
 				{
 					"from": "fajro.6",
 					"to": "fajro.7",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Heat" ]
 					]
@@ -147,6 +161,7 @@
 				{
 					"from": "fajro.6",
 					"to": "fajro.8",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Faj'ro Master Key", 1 ]
 					]
@@ -255,6 +270,7 @@
 				{
 					"from": "garden.east",
 					"to": "zirvitar.1",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Zir'vitar Key", 2 ],
 						[ "any_element" ]
@@ -263,6 +279,7 @@
 				{
 					"from": "zirvitar.1",
 					"to": "zirvitar.2",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Wave", 1 ]
 					]
@@ -270,6 +287,7 @@
 				{
 					"from": "garden.west",
 					"to": "sonajiz.1",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "So'najiz Key", 1 ],
 						[ "any_element" ]
@@ -278,6 +296,7 @@
 				{
 					"from": "sonajiz.1",
 					"to": "sonajiz.2",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "So'najiz Key", 3 ]
 					]
@@ -285,6 +304,7 @@
 				{
 					"from": "sonajiz.2",
 					"to": "sonajiz.3",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "So'najiz Key", 4 ],
 						[ "item", "Radiant Key", 1 ]
@@ -293,6 +313,7 @@
 				{
 					"from": "sonajiz.3",
 					"to": "sonajiz.4",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Shock" ]
 					]
@@ -300,6 +321,7 @@
 				{
 					"from": "garden.mid",
 					"to": "kajo.1",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Azure Drop Shade", 1 ],
 						[ "item", "Purple Bolt Shade", 1 ],
@@ -310,6 +332,7 @@
 				{
 					"from": "kajo.1",
 					"to": "kajo.2",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Krys'kajo Key", 2 ]
 					]
@@ -317,6 +340,7 @@
 				{
 					"from": "kajo.1",
 					"to": "kajo.3",
+					"bidirectional": false,
 					"condition": [
 						[ "item", "Kajo Master Key", 1 ]
 					]
