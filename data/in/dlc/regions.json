@@ -19,6 +19,7 @@
 				{
 					"from": "ridge.north",
 					"to": "dlc_kulero.entry",
+					"bidirectional": false,
 					"condition": [
 						["item", "Ancient Shade", 1]
 					]
@@ -26,6 +27,7 @@
 				{
 					"from": "dlc_kulero.entry",
 					"to": "dlc_kulero.entry.1F",
+					"bidirectional": false,
 					"condition": [
 						["item", "Ku'lero Key", 3],
 						["item", "Wave", 1]
@@ -34,6 +36,7 @@
 				{
 					"from": "dlc_kulero.entry",
 					"to": "dlc_kulero.entry.1L",
+					"bidirectional": false,
 					"condition": [
 						["item", "Ku'lero Key", 3]
 					]
@@ -41,6 +44,7 @@
 				{
 					"from": "dlc_kulero.entry",
 					"to": "dlc_kulero.entry.1R",
+					"bidirectional": false,
 					"condition": [
 						["or",
 							["and",
@@ -54,6 +58,7 @@
 				{
 					"from": "dlc_kulero.entry",
 					"to": "dlc_kulero.GF_R",
+					"bidirectional": false,
 					"condition": [
 						["item", "Heat", 1],
 						["item", "Cold", 1],
@@ -63,25 +68,29 @@
 				{
 					"from": "dlc_kulero.entry",
 					"to": "dlc_kulero.GF_L",
+					"bidirectional": false,
 					"condition": [
 						["item", "Heat", 1],
-                        ["item", "Cold", 1],
+						["item", "Cold", 1],
 						["item", "Wave", 1]
 					]
 				},
 				{
 					"from": "dlc_kulero.GF_R",
 					"to": "dlc_kulero.main",
+					"bidirectional": false,
 					"condition": []
 				},
 				{
 					"from": "dlc_kulero.GF_L",
 					"to": "dlc_kulero.main",
+					"bidirectional": false,
 					"condition": []
 				},
 				{
 					"from": "dlc_kulero.main",
 					"to": "dlc_kulero.B2_R",
+					"bidirectional": false,
 					"condition": [
 						["item", "Heat", 1],
 						["item", "Shock", 1],
@@ -91,6 +100,7 @@
 				{
 					"from": "dlc_kulero.B2_R",
 					"to": "dlc_kulero.B2_R.1",
+					"bidirectional": false,
 					"condition": [
 						["item", "Wave", 1]
 					]
@@ -98,6 +108,7 @@
 				{
 					"from": "dlc_kulero.main",
 					"to": "dlc_kulero.B2_L",
+					"bidirectional": false,
 					"condition": [
 						["item", "Heat", 1],
 						["item", "Wave", 1],
@@ -108,6 +119,7 @@
 				{
 					"from": "dlc_kulero.B2_L",
 					"to": "dlc_kulero.B2_L.1",
+					"bidirectional": false,
 					"condition": [
 						["item", "Ku'lero Key", 3]
 					]
@@ -115,6 +127,7 @@
 				{
 					"from": "dlc_kulero.main",
 					"to": "dlc_kulero.B3_L",
+					"bidirectional": false,
 					"condition": [
 						["item", "Heat", 1],
 						["item", "Cold", 1],
@@ -124,6 +137,7 @@
 				{
 					"from": "dlc_kulero.main",
 					"to": "dlc_kulero.B3_R",
+					"bidirectional": false,
 					"condition": [
 						["item", "Shock", 1],
 						["item", "Wave", 1]
@@ -132,6 +146,7 @@
 				{
 					"from": "dlc_kulero.main",
 					"to": "dlc_kulero.boss",
+					"bidirectional": false,
 					"condition": [
 						["item", "Heat", 1],
 						["item", "Cold", 1],
@@ -141,7 +156,7 @@
 					]
 				}
 			],
-            "goals": {
+			"goals": {
 				"diorbis": {
 					"region": "dlc_kulero.boss"
 				}
